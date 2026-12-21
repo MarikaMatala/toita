@@ -1,39 +1,49 @@
 # Marika Matalamäki | Portfolio and Work Samples
 
-This repository provides a concise introduction to my background, selected experience and current projects. My full portfolio is available at **[marikamatala.github.io](https://marikamatala.github.io/)**.
+<p>
+  <a href="https://marikamatala.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-8E3F27?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Explore portfolio"></a>
+  <a href="https://www.linkedin.com/in/marika-matalamaki"><img src="https://img.shields.io/badge/LinkedIn-Connect-6A7770?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+This repository is a **bilingual portfolio index**: it introduces my background, selected experience, skills and public projects, and directs visitors to the relevant work samples. It is not the source-code repository for each listed project.
 
 ## About
 
 I graduated from **JAMK University of Applied Sciences in May 2026** with a Bachelor of Engineering in Information and Communications Technology (265 ECTS). My studies focused on application development and digital media.
 
-My interests include frontend and web development, application development, UI/UX, visual design, media production and communications. I enjoy combining technical problem-solving with clear, user-friendly design and content.
+My interests include frontend and web development, application development, UI/UX, visual design, media production and communications.
 
 ## Selected experience
 
-- **WIMMA Lab / Pengwin Media:** Assistant Team Lead and Deputy Team Leader, Junior Developer and Media Producer in multidisciplinary project teams. Work included web development, teamwork and digital media.
-- **WIMMA Capstone:** Contributed to a brand renewal through logo and colour palette work, landing-page visuals, UI/UX, accessibility and usability considerations.
-- **JIO Communications Officer:** Planned and produced student-organisation communications and social media content.
-- **Media and communications:** Earlier work includes journalism, interviews, photography, video and audio production, editing and communications support.
+- **WIMMA Lab / Pengwin Media:** Assistant Team Lead and Deputy Team Leader, Junior Developer and Media Producer in multidisciplinary project teams.
+- **WIMMA Capstone:** Logo and colour palette design, landing-page visuals, UI/UX, accessibility and usability considerations.
+- **JIO Communications Officer:** Student-organisation communications and social media content.
+- **Media and communications:** Journalism, interviews, photography, video and audio production, editing and communications support.
 
-## Selected projects
+## Explore the work
 
-| Project | Overview |
+| Project | What you can inspect |
 |---|---|
-| [The Cultured Vault](https://github.com/MarikaMatala/The-Cultured-Vault) | Bilingual, read-only catalogue frontend with 93 seed entries. |
-| [Access & Subtitle QA Toolkit](https://github.com/MarikaMatala/access-subtitle-qa-toolkit) | Browser demo for selected HTML accessibility checks and SRT/WebVTT validation. |
-| [Remote Job Fit](https://github.com/MarikaMatala/remote-job-fit) | Experimental Python job-discovery and skill-matching tool with a TypeScript dashboard. |
-| [Personal Style & Colour Guide](https://github.com/MarikaMatala/personal-style-colour-guide) | Bilingual colour-exploration and style-inspiration prototype. |
-| [IT Support & Service Desk Lab](https://github.com/MarikaMatala/it-support-service-desk-lab) | Independent learning project documenting IT support and troubleshooting exercises. |
+| [Portfolio website](https://marikamatala.github.io/) | Main portfolio, background and work-sample pages |
+| [The Cultured Vault](https://github.com/MarikaMatala/The-Cultured-Vault) | Bilingual catalogue frontend and its implementation |
+| [Access & Subtitle QA Toolkit](https://github.com/MarikaMatala/access-subtitle-qa-toolkit) · [Live demo](https://marikamatala.github.io/access-subtitle-qa-toolkit/) | Browser checks for selected HTML accessibility issues and subtitle files |
+| [Remote Job Fit](https://github.com/MarikaMatala/remote-job-fit) | Python project, TypeScript dashboard and documentation |
+| [Personal Style & Colour Guide](https://github.com/MarikaMatala/personal-style-colour-guide) · [Live demo](https://marikamatala.github.io/personal-style-colour-guide/) | Bilingual colour-exploration prototype |
+| [IT Support & Service Desk Lab](https://github.com/MarikaMatala/it-support-service-desk-lab) | Troubleshooting exercises and learning documentation |
 
-Project descriptions distinguish implemented features from planned work.
+Each project link opens its own repository, where its README explains the implementation, technologies, current status and how to try it. The live demos are the quickest way to explore browser-based projects.
 
 ## Skills and tools
 
 **Development:** HTML, CSS, JavaScript, TypeScript, Python, C#, React, Next.js, Node.js  
 **Design and media:** Figma, Photoshop, Illustrator, Premiere Pro, DaVinci Resolve, photography and video production  
-**Other areas:** Git, GitHub, Linux, technical documentation, communications and content production
+**Workflow:** Git, GitHub, GitLab, Linux, technical documentation and collaborative project work
 
-See my [portfolio skills page](https://marikamatala.github.io/minusta.html) for more detail.
+## How to use this repository
+
+- Start with the [portfolio website](https://marikamatala.github.io/) for the full overview.
+- Use the project links above to inspect source code, documentation and demos.
+- This repository itself is a portfolio index and does not have an application to install or run.
 
 ## Contact
 
@@ -41,33 +51,3 @@ See my [portfolio skills page](https://marikamatala.github.io/minusta.html) for 
 - [LinkedIn](https://www.linkedin.com/in/marika-matalamaki)
 - [GitHub](https://github.com/MarikaMatala)
 - [Email](mailto:marika.matalamaki@gmail.com)
-
----
-
-# Marika Matalamäki | Portfolio ja työnäytteet
-
-Tämä repositorio kokoaa lyhyen esittelyn taustastani, kokemuksestani ja projekteistani. Laajempi portfolio löytyy osoitteesta **[marikamatala.github.io](https://marikamatala.github.io/)**.
-
-## Esittely
-
-Valmistuin **tieto- ja viestintätekniikan insinööriksi (AMK) JAMKista toukokuussa 2026**. Tutkintoon kertyi 265 opintopistettä, ja opintoni painottuivat sovelluskehitykseen ja digitaaliseen mediaan.
-
-Osaamiseni ja kiinnostukseni liittyvät frontend- ja web-kehitykseen, sovelluskehitykseen, UI/UX-suunnitteluun, visuaaliseen suunnitteluun, mediatuotantoon ja viestintään. Minua kiinnostaa teknisen ongelmanratkaisun yhdistäminen selkeään ja käyttäjäystävälliseen toteutukseen.
-
-## Valikoitua kokemusta
-
-- **WIMMA Lab / Pengwin Media:** apulaistiiminvetäjä ja varatiiminvetäjä, junior developer ja media producer monialaisissa projektitiimeissä.
-- **WIMMA Capstone:** osallistuin brändiuudistukseen tekemällä logon ja väripaletin suunnittelua sekä laskeutumissivun visuaalista suunnittelua. Huomioin myös UI/UX:n, saavutettavuuden ja käytettävyyden.
-- **JIO:n viestintävastaava:** suunnittelin ja toteutin opiskelijajärjestön viestintää ja sosiaalisen median sisältöjä.
-- **Media ja viestintä:** kokemusta journalismista, haastatteluista, valokuvauksesta, video- ja äänituotannosta, editoinnista ja viestinnän avustavista tehtävistä.
-
-## Projektit
-
-Yllä olevasta projektitaulukosta löytyvät tärkeimmät julkiset projektini ja niiden kuvaukset. Toteutetut ominaisuudet ja suunniteltu jatkokehitys on eroteltu projektikohtaisesti.
-
-## Yhteystiedot
-
-- [Portfolio](https://marikamatala.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/marika-matalamaki)
-- [GitHub](https://github.com/MarikaMatala)
-- [Sähköposti](mailto:marika.matalamaki@gmail.com)
